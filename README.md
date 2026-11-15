@@ -139,6 +139,15 @@ Query live prediction market odds & real-money implied probabilities (%) from Po
 
 ---
 
+## No Crypto Wallet? Run Bulk Scans on Apify Cloud + n8n
+
+Prefer standard cloud billing (or Apify's **free `$5.00/month` credit**, ~5,000 market rows/mo free) and scheduled Telegram alerts?
+
+- **Apify Actor (`$1.00 / 1K` rows):** [Polymarket & Kalshi Arbitrage Scanner ↗](https://console.apify.com/actors/A9eUlujZqIIOuwpCf)
+- **1-Click n8n Telegram Alert Template:** [ralf9090/n8n-apify-b2b-workflows ↗](https://github.com/ralf9090/n8n-apify-b2b-workflows)
+
+---
+
 ## License
 
 MIT © [ralf9090](https://github.com/ralf9090) — Powered by [Agent Kiosk](https://agent-kiosk.vercel.app) ([Upgrade / Buy API Key](https://agent-kiosk.vercel.app/buy)).
